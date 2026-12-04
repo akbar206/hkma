@@ -1,11 +1,17 @@
 <xml xmlns:o="urn:schemas-microsoft-com:office:office">
- <o:MainFile HRef="../no%204%20un-updated.html"/>
+ <o:MainFile
+  HRef="../IT%20Security%20Reminder%20No.%20131%20Phishing%20Awareness.htm"/>
  <o:File HRef="themedata.thmx"/>
  <o:File HRef="colorschememapping.xml"/>
- <o:File HRef="image001.png"/>
+ <o:File HRef="image001.jpg"/>
  <o:File HRef="image002.jpg"/>
  <o:File HRef="image003.png"/>
  <o:File HRef="image004.jpg"/>
- <o:File HRef="image005.gif"/>
+ <o:File HRef="image005.png"/>
+ <o:File HRef="image006.jpg"/>
+ <o:File HRef="image007.png"/>
+ <o:File HRef="image008.jpg"/>
+ <o:File HRef="image009.png"/>
+ <o:File HRef="image010.gif"/>
  <o:File HRef="filelist.xml"/>
 </xml>
